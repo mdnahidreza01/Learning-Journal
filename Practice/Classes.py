@@ -18,4 +18,4 @@ my_car = Vehicle('Tesla', 'model-3')
 
 print(my_car.model)
 print(my_car.made)
-my_car.drive()
+my_car.get_made_model()
