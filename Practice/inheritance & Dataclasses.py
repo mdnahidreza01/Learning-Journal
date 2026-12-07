@@ -87,6 +87,7 @@ class Person:
     name: str  # __init__ method
     age: int
     password: str = field(repr=False)  # password will be hidden
+    devices: list[str] = field(default_factory=list[str])
     is_alive: bool = True
 
     def __post_init__(self):
@@ -95,8 +96,10 @@ class Person:
             raise ValueError("Age cannot be Negative")
 
 
-person1 = Person('Tom', 25, 'tomas123')
-person2 = Person('Jerry', 25, 'jerry@001')
+person1 = Person('Tom', 25, 'tomas123', devices=[
+                 'laptop', 'Phone', 'Calculator', 'Tablet'])
+person2 = Person('Jerry', 25, 'jerry@001',
+                 devices=['phone', 'desktop', 'camera'])
 
 # person1.age = 19          # The instance of the Person dataclass is immutable !
 # print(person1.age)
