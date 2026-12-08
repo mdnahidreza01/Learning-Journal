@@ -21,5 +21,5 @@ def create_user(first_name: str, last_name: str, age: int) -> dict:
     }
 
 
-user1: dict = create_user('abid', 'hasan', 20)
+user1: dict = create_user('abid', 'hasan', '20')
 print(user1)
